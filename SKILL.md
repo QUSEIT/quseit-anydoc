@@ -11,7 +11,7 @@ metadata:
     related_skills: [ocr-and-documents, nano-pdf, powerpoint]
 ---
 
-# Convert documents to Markdown
+# anydoc (formerly convert-documents-to-markdown)
 
 Run the anydoc CLI. It needs Node 20+ and no install:
 
