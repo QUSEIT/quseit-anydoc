@@ -1,7 +1,7 @@
 ---
-name: convert-documents-to-markdown
-description: "Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly. Converts Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF to GitHub-Flavored Markdown via the anydoc CLI (npx -y @firecrawl/anydoc). Triggers on 文档转Markdown, 读取docx/pptx/xlsx/pdf, 打开办公文档内容."
-version: 1.1.0
+name: anydoc
+description: "Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly. Converts Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF to GitHub-Flavored Markdown via the anydoc CLI (npx -y @firecrawl/anydoc). Triggers on 文档转Markdown, 读取docx/pptx/xlsx/pdf, 打开办公文档内容, anydoc."
+version: 1.2.0
 author: firecrawl (original) / ported to Hermes
 license: MIT
 platforms: [linux, macos, windows]
